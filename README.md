@@ -1,90 +1,95 @@
-<!-- Header -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7F77DD&height=200&section=header&text=Hi%20there,%20I'm%20Farida!%20👋&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Where%20curiosity%20meets%20code,%20and%20data%20tells%20stories%20🌍&descAlignY=58&descSize=16" width="100%"/>
-
+  <img src="assets/atlas.gif" width="100%" alt="Farida Hassan — The Curiosity Atlas. A little explorer travels through six worlds: vision, language, security, cloud, systems, and product plus AI. What else can I build?">
 </div>
 
----
-
-<!-- About Me -->
-## 🌟 About Me
-
-> *"I got completely obsessed with AI and never looked back"*
-
-I'm a **Software Engineering student** at **Egyptian Chinese University** on a mission to build things that think, see, and understand the world 🤖✨
-
-- 👁️ **My favorite superpower?** Computer Vision — teaching machines to **SEE**. Making a model understand an image feels like pure magic 🤩
-- 📊 My world lives between Python scripts and Jupyter notebooks
-- 🌐 A new chapter in **Full-Stack development** is just beginning
-- 🔍 Always asking: *"what does this data actually tell us?"*
-- ⚡ Fun fact: I'm simultaneously training a model **and** myself — the learning never stops
-
----
-
-<!-- What I Build -->
-## 🤖 What I Build
-
-| Project | Description | Stack |
-|--------|-------------|-------|
-| 👁️ **Computer Vision Models** ★ | Making machines understand the visual world | Python · OpenCV · Deep Learning |
-| 🧠 **LSTM Text Classifier** | Reads & understands human language in real-time | Python · BiLSTM · Streamlit |
-| 🛍️ **Customer Clustering** | Reveals hidden behavioral patterns in data | Sklearn · Jupyter · ML |
-| 🔬 **ML Pipelines & Experiments** | End-to-end data science workflows | Python · Pandas · Numpy |
-
----
-
-<!-- Focus Areas -->
-## 🎯 My Focus Areas
-
-```
-★  Computer Vision      ████████████████████  Favorite 🤩
-   Machine Learning     ██████████████████░░  Strong
-   NLP & Deep Learning  █████████████████░░░  Strong
-   Data Science         ████████████████░░░░  Growing
-   Full-Stack Dev       ████████░░░░░░░░░░░░  Learning 🌱
-```
-
----
-
-<!-- Fun Facts -->
-## ⚡ Fun Facts
-
-- 🤫 I build models that can **see AND understand human language** — yet somehow I still can't see my own bugs until 2AM
-- 🔁 I'm simultaneously **training a model and myself**
-- 🔍 I'm always asking *"what does this data actually tell us?"*
-- 🎓 Forever a student — because in AI, the learning truly never stops
-
----
-
-<!-- Goal -->
-## 🚀 The Goal
-
-> **Go from model training → full product deployment**
->
-> *One commit at a time. One breakthrough at a time.*
-
----
+<div align="center">
+  <h2>Hi, I'm Farida. I follow my curiosity.</h2>
+  <p>One question usually leads to another. Can machines see? Can software spot a risk? What happens if we change the rules of a system? Can an AI agent work alongside a developer?</p>
+  <p><b>I turn those questions into projects.</b> I enjoy discovering unfamiliar technologies, connecting ideas across disciplines, and building something I can actually try.</p>
 </div>
 
+## 🗺️ Pick a direction
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/farida-hassan-ali/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hassanfarida269@gmail.com) 
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/vision.gif" width="100%" alt="Vision Lab: animated eye with a scanning line">
+<p><b><a href="https://github.com/faridahassanali/Real-Time-Face-Mask-Detection">Live Mask Detection ↗</a></b><br>A YOLO detector wrapped in a local Flask app with annotated webcam streaming.</p>
+<p><b><a href="https://github.com/faridahassanali/Facial-Recognition-System">Facial Recognition System ↗</a></b><br>A project combining face detection and embeddings with an attendance workflow.</p>
+<p><sub>PYTHON · OPENCV · YOLO · ARCFACE · FLASK</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/language.gif" width="100%" alt="Language and Data: animated chat bubble">
+<p><b><a href="https://github.com/faridahassanali/twitter-nlp-app">LSTM Text Classification ↗</a></b><br>Text preprocessing, a bidirectional LSTM and a Streamlit interface for predictions.</p>
+<p><b><a href="https://github.com/faridahassanali/AI-diploma">AI Diploma Lab ↗</a></b><br>A collection of my AI and machine learning explorations.</p>
+<p><sub>NLP · MACHINE LEARNING · PYTHON · JUPYTER</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/security.gif" width="100%" alt="Security and Audit: animated shield and lock">
+<p><b><a href="https://github.com/faridahassanali/code-security-identifier">Code Security Identifier ↗</a></b><br>Team research project exploring machine learning for Python vulnerability classification.</p>
+<p><b><a href="https://github.com/faridahassanali/AI-POWERED-PRE-AUDIT-RECONCILIATION-PLATFORM">AI-Powered Pre-Audit &amp; Reconciliation ↗</a></b><br>An exploration of deterministic audit checks, human review, and evidence-backed AI explanations.</p>
+<p><sub>AI FOR SECURITY · GRAPHCODEBERT · RAG · HUMAN OVERSIGHT</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/cloud.gif" width="100%" alt="Cloud and Infrastructure: animated cloud with signals">
+<p><b><a href="https://github.com/a-elhaag/glashus">Glashus ↗</a></b><br>Exposure-aware cloud file storage built by a team. I worked on the secure file lifecycle, activity logging and exposure scoring.</p>
+<p><b><a href="https://github.com/a-elhaag/glashus/pull/105">Secure file flow</a></b> · <a href="https://github.com/a-elhaag/glashus/pull/79">Activity log</a> · <a href="https://github.com/a-elhaag/glashus/pull/80">Exposure score</a></p>
+<p><sub>GOOGLE CLOUD · FIREBASE · EVENT-DRIVEN SYSTEMS · ENCRYPTION</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/systems.gif" width="100%" alt="Systems and Simulation: animated route diagram">
+<p><b><a href="https://github.com/faridahassanali/last-metro-after-the-concert">Last Metro After the Concert ↗</a></b><br>I built the animated station UI and service comparison; Menna built the simulation engine. Same fictional crowd, three services, different outcomes.</p>
+<p><b><a href="https://github.com/a-elhaag/Survival-City">Survival City ↗</a></b><br>Team-built disaster-response game. My contributions: <a href="https://github.com/a-elhaag/Survival-City/pull/1">Factory Method</a> and <a href="https://github.com/a-elhaag/Survival-City/pull/2">Command-based dispatch and Undo</a>.</p>
+<p><sub>SIMULATION · C++ · DESIGN PATTERNS · TYPESCRIPT</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/product.gif" width="100%" alt="Apps and Agents: animated application window">
+<p><b>Flwn / Oqelira</b><br>A collaborative software project. I work on an AI coding assistant with developer control, tool integrations, and contextual memory. <i>In development.</i></p>
+<p><b><a href="https://github.com/faridahassanali/schedula">Schedula ↗</a></b><br>Full-stack application project using Next.js and MongoDB.</p>
+<p><b><a href="https://github.com/faridahassanali/School-Management-System-STS-">School Transportation System ↗</a></b><br>A team-built Windows Forms app for students, buses and daily routes.</p>
+<p><sub>AI AGENTS · REACT · NEXT.JS · MONGODB · C# · SQL</sub></p>
+</td>
+</tr>
+</table>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat&logo=anaconda&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=flat&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=faridahassanali&theme=aura&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=faridahassanali&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=faridahassanali&theme=aura&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<details>
+<summary><b>🧭 More trails and team repositories</b></summary>
+<br>
+<ul>
+<li><a href="https://github.com/faridahassanali/Uni_Projects">University Projects</a> — additional academic projects and practice.</li>
+<li><a href="https://github.com/faridahassanali/flwn-design">Flwn Design</a> — shared design resources for Flwn.</li>
+<li><a href="https://github.com/faridahassanali/flwn-data-engine">Flwn Data Engine</a> — team project data and memory service.</li>
+<li><a href="https://github.com/faridahassanali?tab=repositories">Explore all my public repositories ↗</a></li>
+</ul>
+</details>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=faridahassanali&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+## 🎟️ Explorer passport
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=faridahassanali&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<div align="center">
+  <a href="https://github.com/faridahassanali?tab=overview"><img src="assets/passport.svg" width="100%" alt="Explorer passport with a third-party rank estimate, public stats, the visible contribution calendar, streaks, and actual GitHub achievements."></a>
+</div>
 
----
-[![](https://visitcount.itsvg.in/api?id=faridahassanali&icon=0&color=0)](https://visitcount.itsvg.in)
+<sub>Public-only activity. Rank is an estimate from <a href="https://github.com/stats-organization/github-stats-extended">GitHub Stats Extended</a>, not an official GitHub ranking. Achievements come from the <a href="https://github.com/faridahassanali?tab=achievements">public GitHub profile</a>. The passport refreshes weekly via GitHub Actions.</sub>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🎒 What's in my backpack?
+
+**Make machines learn** · Python · PyTorch · TensorFlow · scikit-learn · OpenCV · YOLO
+
+**Build things people can use** · React · TypeScript · Next.js · Node.js · Flask · FastAPI · C#
+
+**Make the pieces fit** · C++ · SQL · PostgreSQL · MongoDB · Google Cloud · Azure · Docker · Git
+
+I don't see these as a checklist. They're instruments I pick up whenever a new question takes me somewhere unfamiliar.
+
+<div align="center">
+  <img src="assets/next-stop.png" width="100%" alt="Next stop: unknown. That is the fun part.">
+  <br><br>
+  <h3>Find me on other trails</h3>
+  <a href="https://www.linkedin.com/in/farida-hassan-4b4a93247/"><img src="assets/linkedin.png" width="165" alt="LinkedIn"></a>
+  <a href="https://github.com/faridahassanali"><img src="assets/github.png" width="165" alt="GitHub"></a><br>
+  <a href="https://github.com/faridahassanali?tab=repositories">All repositories</a>
+</div>
