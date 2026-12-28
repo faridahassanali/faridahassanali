@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="79" viewBox="0 0 320 79" role="img" aria-label="Email">
+  <rect width="320" height="79" fill="#FFF5DF"/>
+  <rect x="5" y="5" width="309" height="68" rx="12" fill="#24222C"/>
+  <rect x="1.5" y="1.5" width="307" height="66" rx="12" fill="#69DCC7" stroke="#24222C" stroke-width="3"/>
+  <rect x="12" y="10" width="51" height="48" rx="8" fill="#FFF5DF" stroke="#24222C" stroke-width="2"/>
+  <rect x="23" y="24" width="29" height="21" rx="3" fill="none" stroke="#24222C" stroke-width="2.6"/>
+  <path d="M24 26L37.5 36 51 26" fill="none" stroke="#24222C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="43" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="26" fill="#24222C">EMAIL</text>
+  <path d="M272 43L286 29M274 29H286V41" fill="none" stroke="#24222C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
