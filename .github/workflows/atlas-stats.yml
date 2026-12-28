@@ -1,5 +1,10 @@
 name: Refresh Atlas passport
 on:
+  push:
+    branches: [main]
+    paths:
+      - "refresh_stats.py"
+      - ".github/workflows/atlas-stats.yml"
   schedule:
     - cron: "17 6 * * 1"
   workflow_dispatch:
