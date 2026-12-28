@@ -70,7 +70,7 @@
 ## 🎟️ Explorer passport
 
 <div align="center">
-  <a href="https://github.com/faridahassanali?tab=overview"><img src="assets/passport.svg" width="100%" alt="Explorer passport with a third-party rank estimate, public stats, the visible contribution calendar, streaks, and actual GitHub achievements."></a>
+  <a href="https://github.com/faridahassanali?tab=overview"><img src="assets/passport-9e07ede8b52e.svg" width="100%" alt="Explorer passport with a third-party rank estimate, public stats, the visible contribution calendar, streaks, and actual GitHub achievements."></a>
 </div>
 
 <sub>Public-only activity. Rank is an estimate from <a href="https://github.com/stats-organization/github-stats-extended">GitHub Stats Extended</a>, not an official GitHub ranking. Achievements come from the <a href="https://github.com/faridahassanali?tab=achievements">public GitHub profile</a>. The passport refreshes weekly via GitHub Actions.</sub>

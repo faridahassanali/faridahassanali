@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 import argparse
+import hashlib
 
 ROOT=Path(__file__).resolve().parent
 USER="faridahassanali"
@@ -125,6 +126,24 @@ def main():
     stats=parse_rank(s);graph=parse_graph(g);ach=parse_achievements(a)
     out=generate(stats,graph,ach)
     ET.fromstring(out)
-    dest=ROOT/'assets'/'passport.svg';tmp=dest.with_suffix('.tmp');tmp.write_text(out,encoding='utf-8');tmp.replace(dest)
+    # Give each generated image a content-addressed URL so browsers and GitHub's
+    # image caches never reuse an old passport after a data change.
+    data=out.encode('utf-8')
+    key=hashlib.sha1(b'blob '+str(len(data)).encode('ascii')+b'\x00'+data).hexdigest()[:12]
+    assets=ROOT/'assets'
+    dest=assets/'passport.svg'
+    versioned=assets/f'passport-{key}.svg'
+    readme=ROOT/'README.md'
+    text=readme.read_text(encoding='utf-8')
+    updated,count=re.subn(r'src="assets/passport(?:-[0-9a-f]{12})?\.svg"',
+                          f'src="assets/{versioned.name}"',text)
+    if count!=1:
+        raise ValueError("Expected exactly one passport image in README; old version retained")
+    for target in (dest,versioned):
+        tmp=target.with_suffix('.tmp');tmp.write_bytes(data);tmp.replace(target)
+    tmp=readme.with_suffix('.tmp');tmp.write_text(updated,encoding='utf-8');tmp.replace(readme)
+    for stale in assets.glob('passport-*.svg'):
+        if stale!=versioned and re.fullmatch(r'passport-[0-9a-f]{12}\.svg',stale.name):
+            stale.unlink()
     print('Updated passport:', stats['level-rank-icon'],sum(x[0] for x in graph.values()),[v for k,v in ach])
 if __name__=='__main__':main()

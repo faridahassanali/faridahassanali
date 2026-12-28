@@ -24,7 +24,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/passport.svg
+          git add -A -- 'assets/passport*.svg' README.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Refresh Atlas activity passport"
           git push
