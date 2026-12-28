@@ -90,7 +90,7 @@ I don't see these as a checklist. They're instruments I pick up whenever a new q
   <br><br>
   <h3>Find me on other trails</h3>
   <a href="https://www.linkedin.com/in/farida-hassan-4b4a93247/"><img src="assets/linkedin.png" width="165" alt="LinkedIn"></a>
-  <a href="https://github.com/faridahassanali"><img src="assets/github.png" width="165" alt="GitHub"></a><br>
+  <a href="mailto:hassanfarida269@gmail.com"><img src="assets/email.svg" width="165" alt="Email"></a><br>
   <a href="https://github.com/faridahassanali?tab=repositories">All repositories</a>
   <br><br>
   <sub>© 2026 Farida Hassan · The Curiosity Atlas · <a href="COPYRIGHT.md">All Rights Reserved</a></sub>
